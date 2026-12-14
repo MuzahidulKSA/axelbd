@@ -18,7 +18,7 @@ export default function PortfolioMenu() {
         onClick={() => setOpen((prev) => !prev)}
         className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-amber-500 text-xs sm:text-sm font-semibold text-white transition cursor-pointer"
         aria-label="পোর্টফোলিও মেনু"
-      >মুজাহিদুল ইসলাম
+>
         <UserCheck className="w-4 h-4 text-amber-400" />
         <span>পোর্টফোলিও</span>
         <ChevronDown
